@@ -5,13 +5,13 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Lantern Isles</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Alegreya+SC:wght@700;800&family=Alegreya+Sans:wght@400;500;700;800&display=swap" rel="stylesheet">
 <style>
 /* VOICE playful occasion, a family board game night
    IDEA a boxed board game spread on a wooden table: thick card tiles, brass lantern pieces, a score card
    PICTURE the live archipelago itself, tiles with sea, islands, ferry lanes and lighthouses
    COLOUR walnut table ground, teal sea, island green, sand, coral accent; player colours for pieces
-   TYPE Fredoka for titles and numbers + Nunito for text
+   TYPE Alegreya SC for titles, Alegreya Sans for text and numbers
    LAYOUT laptop: board fills the left, score card column on the right; phone: board on top, card below */
 :root{color-scheme:light dark;--wood:#5b3a26;--wood2:#4a2f1f;--card:light-dark(#fbf6ec,#1f2a2c);--card2:light-dark(#f1e9d8,#273436);--ink:light-dark(#1f2a2c,#f3ecdf);--mute:light-dark(#5e6b6c,#a9b5b3);--teal:#2b9a93;--coral:#ff6f59;--line:light-dark(#d9ccb2,#3a4a4c)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
@@ -20,9 +20,9 @@ html,body{height:100%}
 [hidden]{display:none!important}
 body{display:flex;flex-direction:column}
 main{flex:1;min-height:0;overflow:auto}
-body{margin:0;color:var(--ink);font:16px/1.5 Nunito,system-ui,sans-serif;overflow-x:clip;background:var(--wood);background-image:repeating-linear-gradient(97deg,rgba(255,255,255,.03) 0 3px,transparent 3px 11px),repeating-linear-gradient(93deg,rgba(0,0,0,.08) 0 2px,transparent 2px 23px),linear-gradient(180deg,#6a452e,var(--wood2))}
-h1,h2,h3,.num{font-family:Fredoka,Nunito,sans-serif;letter-spacing:-.01em}
-button{font:600 16px Nunito,sans-serif;min-height:44px;padding:0 16px;border-radius:12px;border:2px solid var(--ink);background:var(--card);color:var(--ink);cursor:pointer;box-shadow:0 3px 0 var(--ink)}
+body{margin:0;color:var(--ink);font:16px/1.5 "Alegreya Sans",system-ui,sans-serif;overflow-x:clip;background:var(--wood);background-image:repeating-linear-gradient(97deg,rgba(255,255,255,.03) 0 3px,transparent 3px 11px),repeating-linear-gradient(93deg,rgba(0,0,0,.08) 0 2px,transparent 2px 23px),linear-gradient(180deg,#6a452e,var(--wood2))}
+h1,h2,h3,.num{font-family:"Alegreya SC",serif;letter-spacing:-.01em}
+button{font:600 16px "Alegreya Sans",sans-serif;min-height:44px;padding:0 16px;border-radius:12px;border:2px solid var(--ink);background:var(--card);color:var(--ink);cursor:pointer;box-shadow:0 3px 0 var(--ink)}
 button:hover{transform:translateY(-1px)}
 button:active{transform:translateY(2px);box-shadow:0 1px 0 var(--ink)}
 button:focus-visible,.spot:focus-visible{outline:3px solid var(--coral);outline-offset:2px}
@@ -32,7 +32,7 @@ button:disabled{opacity:.45;cursor:default;transform:none}
 .top h1{margin:0;font-size:28px;line-height:1.05;display:flex;align-items:center;gap:8px}
 .top .sp{flex:1}
 .top button{background:#fbf1df;color:#2a1a10;border-color:#2a1a10;box-shadow:0 3px 0 #2a1a10;min-height:40px;font-size:15px}
-.code{font:600 15px Fredoka,sans-serif;background:rgba(0,0,0,.25);padding:6px 10px;border-radius:10px}
+.code{font:600 15px "Alegreya SC",serif;background:rgba(0,0,0,.25);padding:6px 10px;border-radius:10px}
 .screen{padding:0 max(16px,2vw) 20px}
 body.welcome .top{position:absolute;top:0;right:0;z-index:5;padding:12px}body.welcome .top>*:not(.snd){display:none!important}
 .snd{display:flex;gap:6px}.snd button{min-width:40px;min-height:40px;padding:0;font-size:20px;line-height:1;border-radius:50%;display:grid;place-items:center;position:relative}
@@ -44,7 +44,7 @@ body.welcome .top{position:absolute;top:0;right:0;z-index:5;padding:12px}body.we
 .glass{width:100%;box-sizing:border-box;padding:18px;border-radius:22px;color:#fff;background:rgba(10,36,42,.38);-webkit-backdrop-filter:blur(12px) saturate(1.15);backdrop-filter:blur(12px) saturate(1.15);border:1px solid rgba(255,255,255,.28);box-shadow:0 18px 40px rgba(0,0,0,.28)}
 .modes{display:grid;grid-template-columns:1fr 1fr;gap:12px}
 .mode{display:flex;flex-direction:column;align-items:flex-start;gap:4px;text-align:left;min-height:104px;padding:14px 16px;border-radius:16px;background:#fff6e4;border-color:#1f1410;box-shadow:0 4px 0 #1f1410}
-.mode b{font:600 22px Fredoka,sans-serif;color:#1f1410}
+.mode b{font:600 22px "Alegreya SC",serif;color:#1f1410}
 .mode span{font-weight:600;font-size:14px;color:#6a5544;line-height:1.3}
 #mSolo b::before,#mDuo b::before{content:"";display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:8px;background:var(--coral);vertical-align:2px}
 #mDuo b::before{background:#3ccf91}
@@ -55,7 +55,7 @@ body.welcome .top{position:absolute;top:0;right:0;z-index:5;padding:12px}body.we
 .split>div{background:rgba(255,255,255,.1);border-radius:14px;padding:12px}
 .fld{display:flex;align-items:center;gap:10px;font-weight:700;margin-bottom:12px}
 #joinForm{flex-wrap:nowrap}
-#joinCode{font:600 17px Fredoka,sans-serif;min-height:44px;border-radius:10px;border:2px solid #1f1410;padding:0 10px;width:100%;min-width:0;text-transform:lowercase;box-sizing:border-box}
+#joinCode{font:600 17px "Alegreya SC",serif;min-height:44px;border-radius:10px;border:2px solid #1f1410;padding:0 10px;width:100%;min-width:0;text-transform:lowercase;box-sizing:border-box}
 .back{background:transparent;color:#fff;border-color:rgba(255,255,255,.7);box-shadow:none}
 .foot{display:flex;justify-content:center;gap:10px;align-items:center;margin-top:14px;color:rgba(255,255,255,.75)}
 .link{background:none;border:0;box-shadow:none;color:#fff;text-decoration:underline;text-underline-offset:3px;padding:0 4px;min-height:36px;font-size:15px}
@@ -67,12 +67,12 @@ body.welcome .top{position:absolute;top:0;right:0;z-index:5;padding:12px}body.we
 .glass[data-pane] .modes,.glass[data-pane] .foot{display:none}
 @media(max-width:560px){.modes,.split{grid-template-columns:1fr}.mode{min-height:0}}
 .num.bump{animation:bump .5s ease-out}@keyframes bump{30%{transform:scale(1.35);color:var(--coral)}}
-#cue{position:absolute;left:50%;top:38%;transform:translate(-50%,-50%);pointer-events:none;font:600 clamp(28px,4vw,46px) Fredoka,sans-serif;color:#fff;text-shadow:0 3px 0 rgba(31,20,16,.6),0 8px 24px rgba(0,0,0,.45);opacity:0;white-space:nowrap;display:flex;align-items:center;gap:12px}
+#cue{position:absolute;left:50%;top:38%;transform:translate(-50%,-50%);pointer-events:none;font:600 clamp(28px,4vw,46px) "Alegreya SC",serif;color:#fff;text-shadow:0 3px 0 rgba(31,20,16,.6),0 8px 24px rgba(0,0,0,.45);opacity:0;white-space:nowrap;display:flex;align-items:center;gap:12px}
 #cue i{width:22px;height:22px;border-radius:50%;background:var(--c);box-shadow:0 0 0 3px #fff,0 0 18px var(--c)}
 #cue.on{animation:cue 1.5s ease-out forwards}@keyframes cue{0%{opacity:0;transform:translate(-50%,-30%) scale(.8)}18%{opacity:1;transform:translate(-50%,-50%) scale(1.05)}28%{transform:translate(-50%,-50%) scale(1)}75%{opacity:1}100%{opacity:0;transform:translate(-50%,-62%)}}
 .panel.myturn{animation:glowp 1.2s ease-out}@keyframes glowp{0%{box-shadow:0 0 0 0 rgba(255,111,89,.9),0 6px 0 rgba(0,0,0,.25)}100%{box-shadow:0 0 0 14px rgba(255,111,89,0),0 6px 0 rgba(0,0,0,.25)}}
 @media (prefers-reduced-motion:reduce){#cue.on,.panel.myturn,.num.bump{animation:none}#cue.on{opacity:0}}
-.bigcode{font:600 30px Fredoka,sans-serif;letter-spacing:.06em;color:var(--ink);background:var(--card2);border:2px dashed var(--ink);border-radius:12px;padding:6px 14px;display:block;width:max-content;margin:8px 0}
+.bigcode{font:600 30px "Alegreya SC",serif;letter-spacing:.06em;color:var(--ink);background:var(--card2);border:2px dashed var(--ink);border-radius:12px;padding:6px 14px;display:block;width:max-content;margin:8px 0}
 .turn.nopv{grid-template-columns:minmax(0,1fr)}.turn.nopv>svg,.turn.nopv>canvas{display:none!important}
 .panel{background:var(--card);border-radius:16px;padding:20px;box-shadow:0 6px 0 rgba(0,0,0,.25),0 14px 30px rgba(0,0,0,.25)}
 .hero svg{width:100%;height:auto;display:block;border-radius:12px}
@@ -81,11 +81,11 @@ body.welcome .top{position:absolute;top:0;right:0;z-index:5;padding:12px}body.we
 .row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
 .tables{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:8px}
 .tables li{display:flex;align-items:center;gap:10px;padding:10px 12px;border:2px solid var(--line);border-radius:12px;background:var(--card2)}
-.tables li b{font-family:Fredoka,sans-serif;font-weight:600}
+.tables li b{font-family:"Alegreya SC",serif;font-weight:600}
 .tables li span{color:var(--mute);font-size:14px;flex:1}
 .empty{color:var(--mute);font-size:15px}
 h3{margin:18px 0 4px;font-size:20px}
-select{font:16px Nunito,sans-serif;min-height:44px;border-radius:10px;border:2px solid var(--ink);background:var(--card);color:var(--ink);padding:0 8px}
+select{font:16px "Alegreya Sans",sans-serif;min-height:44px;border-radius:10px;border:2px solid var(--ink);background:var(--card);color:var(--ink);padding:0 8px}
 #game{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:16px;height:100%}
 .boardwrap{position:relative;border-radius:18px;overflow:hidden;min-height:420px;background:radial-gradient(ellipse at 50% 40%,rgba(255,220,160,.12),transparent 70%);box-shadow:inset 0 0 0 2px rgba(0,0,0,.2)}
 #board{position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:grab}
@@ -135,9 +135,9 @@ details ul{padding-left:18px;margin:6px 0}
 /* ---- game screen panels: cream cards with gold trim and a green tag, like the logo */
 .top h1 .mini{height:50px;width:auto;display:block;filter:drop-shadow(0 2px 2px rgba(0,0,0,.5)) drop-shadow(0 4px 10px rgba(0,0,0,.35))}
 .side .panel{position:relative;padding:16px 16px 14px;border:2px solid #c99a4a;border-radius:18px;background:linear-gradient(180deg,var(--card),var(--card2));box-shadow:inset 0 0 0 3px light-dark(#fffaf0,#2c3a3c),0 6px 0 rgba(0,0,0,.28),0 14px 28px rgba(0,0,0,.25)}
-.ptag{display:flex;align-items:center;gap:8px;margin:-16px -16px 12px;padding:7px 14px;border-radius:15px 15px 0 0;background:linear-gradient(180deg,#24806a,#1b6655);color:#fdf3d8;font:600 14px Fredoka,sans-serif;letter-spacing:.08em;text-transform:uppercase;border-bottom:2px solid #c99a4a;list-style:none}
+.ptag{display:flex;align-items:center;gap:8px;margin:-16px -16px 12px;padding:7px 14px;border-radius:15px 15px 0 0;background:linear-gradient(180deg,#24806a,#1b6655);color:#fdf3d8;font:600 14px "Alegreya SC",serif;letter-spacing:.08em;text-transform:uppercase;border-bottom:2px solid #c99a4a;list-style:none}
 .ptag::-webkit-details-marker{display:none}
-.ptag .meta{margin:0 0 0 auto;display:flex;gap:8px;align-items:center;color:#fdf3d8;font:700 12px Nunito,sans-serif;letter-spacing:0;text-transform:none}
+.ptag .meta{margin:0 0 0 auto;display:flex;gap:8px;align-items:center;color:#fdf3d8;font:700 12px "Alegreya Sans",sans-serif;letter-spacing:0;text-transform:none}
 .badge{background:rgba(253,243,216,.18);border:1px solid rgba(253,243,216,.45);border-radius:999px;padding:1px 8px}
 .tp{--pc:var(--coral)}
 .tp .ptag{background:linear-gradient(180deg,color-mix(in srgb,var(--pc) 80%,#1b6655),color-mix(in srgb,var(--pc) 55%,#1b6655))}
@@ -207,12 +207,12 @@ details ul{padding-left:18px;margin:6px 0}
 .ranks{list-style:none;margin:0 0 14px;padding:0;display:grid;gap:8px}
 .ranks li{display:grid;grid-template-columns:30px minmax(0,1fr) auto;gap:10px;align-items:center;padding:8px 12px;border-radius:14px;background:color-mix(in srgb,var(--pc) 10%,var(--card));border:2px solid color-mix(in srgb,var(--pc) 45%,transparent)}
 .ranks li.first{border-color:var(--pc);box-shadow:0 0 0 3px color-mix(in srgb,var(--pc) 25%,transparent)}
-.ranks .pos{font:600 22px Fredoka,sans-serif;text-align:center;color:#a8792c}
+.ranks .pos{font:600 22px "Alegreya SC",serif;text-align:center;color:#a8792c}
 .ranks .who{font-weight:800}
 .ranks .bar{height:8px;border-radius:4px;background:color-mix(in srgb,var(--pc) 20%,transparent);margin-top:5px;overflow:hidden}
 .ranks .bar i{display:block;height:100%;width:0;border-radius:4px;background:var(--pc);transition:width 1s cubic-bezier(.2,.8,.2,1)}
 .ranks .brk{font-size:12px;color:var(--mute);margin-top:4px}
-.ranks .pts{font:600 30px Fredoka,sans-serif;font-variant-numeric:tabular-nums}
+.ranks .pts{font:600 30px "Alegreya SC",serif;font-variant-numeric:tabular-nums}
 .endacts{display:flex;gap:8px;flex-wrap:wrap;justify-content:center}
 .endacts button{border-radius:999px}
 .endacts .wait{color:var(--mute);font-size:14px;width:100%;text-align:center;margin:0 0 4px}
@@ -221,6 +221,55 @@ details ul{padding-left:18px;margin:6px 0}
 @keyframes fall{to{transform:translate(var(--x),110svh) rotate(var(--r));opacity:.2}}
 #endScreen:not([hidden]) .endcard{animation:pop .5s cubic-bezier(.2,1.4,.4,1)}@keyframes pop{from{transform:scale(.85);opacity:0}}
 @media (prefers-reduced-motion:reduce){.sparks{display:none}#endScreen .endcard{animation:none!important}.ranks .bar i{transition:none}}
+
+/* ---- round 2: printed-game typography, bevelled buttons, icon tools */
+body{font-size:17px}
+h1,h2,h3,.ptag,.mode b,.winner h2{font-family:"Alegreya SC",serif;font-weight:800;letter-spacing:.01em}
+.ptag{font-size:15px;letter-spacing:.1em}
+.num,.players .num,.ranks .pts,.ranks .pos,.code,.bigcode,#joinCode,.tables li b{font-family:"Alegreya Sans",sans-serif;font-weight:800;font-variant-numeric:lining-nums tabular-nums}
+.bigcode{letter-spacing:.08em}
+button{font:700 17px "Alegreya Sans",sans-serif;border-radius:12px;border:2px solid #2a1a10;color:#2a1a10;background:linear-gradient(180deg,#fffaf0,#efe2c4);box-shadow:inset 0 1px 0 rgba(255,255,255,.95),inset 0 -3px 0 rgba(140,96,40,.2),0 3px 0 #2a1a10,0 5px 8px rgba(0,0,0,.18);transition:transform .08s,box-shadow .08s,filter .15s}
+button:hover{transform:none;filter:brightness(1.04)}
+button:active{transform:translateY(3px);box-shadow:inset 0 2px 4px rgba(60,35,10,.28),0 0 0 #2a1a10,0 1px 2px rgba(0,0,0,.2)}
+button.go{color:#2a120a;border-color:#2a1a10;background:linear-gradient(180deg,#ff917b,#ec5a43);box-shadow:inset 0 1px 0 rgba(255,225,210,.9),inset 0 -3px 0 rgba(120,30,10,.25),0 3px 0 #2a1a10,0 5px 8px rgba(0,0,0,.2)}
+button:disabled{filter:grayscale(.4)}
+.acts button,.endacts button{border-radius:12px}
+.acts{flex-wrap:nowrap}.acts button{padding:0 13px;flex:0 1 auto;white-space:nowrap}
+.acts button:not(.go){background:linear-gradient(180deg,#fffaf0,#efe2c4)}
+.top button{background:linear-gradient(180deg,#fffaf0,#efe2c4);color:#2a1a10;border-color:#2a1a10;min-height:42px}
+.icl{display:inline-flex;align-items:center;gap:7px;padding:0 14px 0 10px}
+.ic{display:block;flex:none}
+.snd button{border-radius:12px;min-width:42px;min-height:42px}
+.snd button.off::after{left:9px;right:9px}
+.zoom{gap:10px;align-items:flex-end}
+.seg{display:flex;border:2px solid #2a1a10;border-radius:13px;box-shadow:0 3px 0 #2a1a10,0 5px 8px rgba(0,0,0,.2);overflow:hidden}
+.seg button{border:0;border-radius:0;box-shadow:inset 0 1px 0 rgba(255,255,255,.95),inset 0 -3px 0 rgba(140,96,40,.2);min-width:44px;min-height:42px;display:grid;place-items:center;padding:0}
+.seg button+button{border-left:1.5px solid rgba(42,26,16,.35)}
+.seg button:active{transform:none;box-shadow:inset 0 3px 5px rgba(60,35,10,.3)}
+.zoom .seg:empty{display:none}
+.turnb::before{content:"";width:18px;height:18px;margin-right:6px;display:inline-block;vertical-align:-3px;background:currentColor;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M19 12a7 7 0 1 1-2.1-5' fill='none' stroke='black' stroke-width='2.6' stroke-linecap='round'/%3E%3Cpath d='M19 3.5V8h-4.5' fill='none' stroke='black' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M19 12a7 7 0 1 1-2.1-5' fill='none' stroke='black' stroke-width='2.6' stroke-linecap='round'/%3E%3Cpath d='M19 3.5V8h-4.5' fill='none' stroke='black' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/contain no-repeat}
+.boardwrap{background:radial-gradient(ellipse at 50% 45%,rgba(255,214,150,.1),transparent 65%);box-shadow:inset 0 0 0 2px rgba(0,0,0,.25),inset 0 0 90px rgba(20,10,4,.55)}
+.boardwrap::after{content:"";position:absolute;inset:0;pointer-events:none;border-radius:inherit;box-shadow:inset 0 0 0 1px rgba(255,230,190,.08),inset 0 30px 60px -30px rgba(0,0,0,.45)}
+.hint{font-size:14px}
+.mode span{font-size:15.5px}.turn p,.tp .turn p{font-size:15.5px;line-height:1.35}.pane p{font-size:15.5px}.ranks .brk{font-size:13px}.ptag .meta{font:700 13px "Alegreya Sans",sans-serif}
+.mode b{font-size:24px}
+@media(max-width:700px){
+  .top button{min-height:38px}.icl{padding:0 10px 0 8px}
+  .zoom{top:104px;gap:8px;align-items:flex-end}
+  .seg{flex-direction:column}
+  .seg button{min-width:40px;min-height:40px}
+  .seg button+button{border-left:0;border-top:1.5px solid rgba(42,26,16,.35)}
+  .zoom .seg:first-of-type{display:none}
+  #zOut{display:grid!important}
+  #logBtn{display:none!important}
+}
+
+/* even borders everywhere: no thick bottom edge */
+button,.top button,.zoom button,.mode,button.go,.acts button,.endacts button,.snd button{box-shadow:inset 0 1px 0 rgba(255,255,255,.9),0 2px 6px rgba(0,0,0,.18)!important}
+button.go{box-shadow:inset 0 1px 0 rgba(255,225,210,.85),0 2px 6px rgba(0,0,0,.2)!important}
+.seg{box-shadow:0 2px 6px rgba(0,0,0,.18)}.seg button{box-shadow:inset 0 1px 0 rgba(255,255,255,.9)!important}
+.back,.link{box-shadow:none!important}
+button:active,.seg button:active{transform:translateY(1px);box-shadow:inset 0 2px 4px rgba(60,35,10,.3)!important}
 .namerow{align-items:center;gap:10px;margin:0 0 12px}.namerow label{font-weight:700}.namerow input{flex:1;min-width:0}
 </style>
 </head>
@@ -229,9 +278,9 @@ details ul{padding-left:18px;margin:6px 0}
   <h1><img class="mini" src="img/logo.webp" alt="Lantern Isles" width="1100" height="626"></h1>
   <span class="sp"></span>
   <span class="code" id="tcode" hidden></span>
-  <button id="bInvite" hidden>Copy invite link</button>
+  <button id="bInvite" class="icl" hidden><svg class="ic" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg><span>Invite</span></button>
   <span class="snd"><button id="sMusic" aria-label="Music" title="Music"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 17V6l10-2v11" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><circle cx="6.5" cy="17.5" r="2.8" fill="currentColor"/><circle cx="16.5" cy="15.5" r="2.8" fill="currentColor"/></svg></button><button id="sSfx" aria-label="Sound effects" title="Sound effects"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button></span>
-  <button id="bLeave" hidden>Main menu</button>
+  <button id="bLeave" class="icl" hidden><svg class="ic" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2 3h-4z" fill="currentColor"/><path d="M9.5 8h5l1.5 12h-8z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M9 13h6" stroke="currentColor" stroke-width="2"/><path d="M5 20h14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span>Menu</span></button>
 </header>
 <main>
 <section id="lobby" class="screen">
@@ -259,7 +308,7 @@ details ul{padding-left:18px;margin:6px 0}
         <details class="open-tables"><summary>Or pick an open game</summary><ul class="tables" id="tables"><li class="empty">Looking for games…</li></ul></details>
         <div class="row"><button class="back" data-back>Back</button></div>
       </div>
-      <div class="foot"><button class="link" id="mLocal">Pass and play on one screen</button><span aria-hidden="true">·</span><button class="link" id="mRules">How to play</button></div>
+      <div class="foot"><button class="link" id="mLocal" hidden>Pass and play on one screen</button><button class="link" id="mRules">How to play</button></div>
       <div class="pane" id="pLocal" hidden>
         <h2>Pass and play</h2>
         <div class="row"><select id="seats" aria-label="Players on this screen"><option value="2">2 players</option><option value="3">3 players</option><option value="4">4 players</option><option value="5">5 players</option></select><button class="go" id="bLocal">Start</button><button class="back" data-back>Back</button></div>
@@ -284,7 +333,7 @@ details ul{padding-left:18px;margin:6px 0}
     <svg id="board" aria-label="Game board"><g id="cam"></g></svg>
     <div class="hint" id="hint" hidden>Drag to orbit, right-drag or two fingers to pan, scroll or pinch to zoom</div>
     <div id="banner"></div><div id="cue" aria-live="polite"></div>
-    <div class="zoom"><button id="logBtn" aria-label="Show logbook">Log</button><button id="vTop" hidden>Top</button><button id="vTilt" hidden>Tilt</button><button id="vMode">2D</button><button id="zOut" aria-label="Zoom out">−</button><button id="zFit" aria-label="Fit board">Fit</button><button id="zIn" aria-label="Zoom in">+</button></div>
+    <div class="zoom"><button id="logBtn" hidden></button><span class="seg"><button id="vTop" hidden aria-label="View from above" title="View from above"><svg class="ic" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 4v16M4 12h16" stroke="currentColor" stroke-width="1.6" opacity=".7"/></svg></button><button id="vTilt" hidden aria-label="Tilted view" title="Tilted view"><svg class="ic" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7h10l4 11H3z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M12 7v11M5 12.5h14" stroke="currentColor" stroke-width="1.6" opacity=".7"/></svg></button><button id="vMode" aria-label="Switch to 2D" title="Switch to 2D"><svg class="ic" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><text x="12" y="16" text-anchor="middle" font-size="9" font-weight="800" font-family="Alegreya Sans,sans-serif" fill="currentColor">2D</text></svg></button></span><span class="seg"><button id="zOut" aria-label="Zoom out" title="Zoom out"><svg class="ic" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></button><button id="zFit" aria-label="Fit board" title="Fit board"><svg class="ic" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><rect x="9" y="9" width="6" height="6" rx="1" fill="currentColor"/></svg></button><button id="zIn" aria-label="Zoom in" title="Zoom in"><svg class="ic" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></button></span></div>
   </div>
   <aside class="side">
     <div class="panel tp">
@@ -296,7 +345,7 @@ details ul{padding-left:18px;margin:6px 0}
       <div class="ptag">Crew<span class="meta"><span id="deckLeft"></span><span id="tblStatus" class="badge"></span></span></div>
       <ul class="players" id="players"></ul>
     </div>
-    <details class="panel lp" id="logBox" open><summary class="ptag">Logbook</summary><ul class="log" id="log"></ul></details>
+    <details class="panel lp" id="logBox" open hidden><summary class="ptag">Logbook</summary><ul class="log" id="log"></ul></details>
   </aside>
 </section>
 </main>
@@ -661,7 +710,7 @@ function renderSide(){
   }else if(me===T&&state.current!=null){
     if(!tent){$('tHead').textContent='Your turn';$('tSub').textContent='Pick a glowing spot on the board for this tile.'}
     else if(!tent.locked){$('tHead').textContent='Turn it, then confirm';$('tSub').textContent=`${tent.rots.length} way${tent.rots.length>1?'s':''} to fit here. ${matchMedia('(pointer:coarse)').matches?'Tap the tile or Turn to rotate it.':'Tap the tile or press R to turn.'}`;
-      btn('Turn',rotate);btn('Confirm tile',lockTile,'go');btn('Cancel',()=>{tent=null;sendGhost();render()})}
+      btn('Turn',rotate,'turnb');btn('Confirm tile',lockTile,'go');btn('Cancel',()=>{tent=null;sendGhost();render()})}
     else{$('tHead').textContent='Post a keeper?';$('tSub').textContent=tent.opts.length?`Tap a ring on the tile. ${state.players[me].k} keeper${state.players[me].k===1?'':'s'} left.`:'No free feature here for a keeper.';
       btn(tent.kf>=0?'End turn':'End turn without keeper',()=>commit(tent.kf),'go');btn('Back',()=>{tent.locked=false;tent.kf=-1;render()})}
   }else{$('tHead').textContent=mode==='solo'?`${nm(T)} is thinking…`:`${nm(T)} is playing`;$('tSub').textContent=me<0?'You are watching this table.':'Your turn comes round soon.'}
@@ -862,7 +911,7 @@ function make3D(){
   const scene=new T3.Scene();
   {const c=document.createElement('canvas');c.width=c.height=512;const g=c.getContext('2d'),r=g.createRadialGradient(256,230,20,256,256,360);r.addColorStop(0,'#4a2f1f');r.addColorStop(.6,'#2e1d13');r.addColorStop(1,'#140c08');g.fillStyle=r;g.fillRect(0,0,512,512);const bt=new T3.CanvasTexture(c);bt.encoding=T3.sRGBEncoding;scene.background=bt}
   scene.fog=new T3.FogExp2('#1e130c',.042);
-  const cam3=new T3.PerspectiveCamera(40,1,.1,100);cam3.position.set(0,6.5,6);
+  const cam3=new T3.PerspectiveCamera(36,1,.1,100);cam3.position.set(0,5.2,6.3);
   const ctl=new T3.OrbitControls(cam3,cv);ctl.enableDamping=true;ctl.dampingFactor=.12;ctl.maxPolarAngle=1.32;ctl.minDistance=1.6;ctl.maxDistance=28;ctl.screenSpacePanning=false;
   scene.add(new T3.HemisphereLight('#ffeedd','#3a2416',.3));
   const sun=new T3.SpotLight('#ffdcb4',1.2,0,.7,.85,1);sun.position.set(3,11,4);sun.castShadow=true;sun.shadow.mapSize.set(2048,2048);sun.shadow.bias=-.0004;sun.shadow.normalBias=.01;sun.shadow.camera.near=4;sun.shadow.camera.far=30;
@@ -883,10 +932,12 @@ function make3D(){
   const ptex=(f,rep,srgb)=>{const t=TL.load('tex/'+f);t.wrapS=t.wrapT=T3.RepeatWrapping;t.repeat.set(rep,rep);t.anisotropy=aniso;if(srgb)t.encoding=T3.sRGBEncoding;return t};
   const table=new T3.Mesh(new T3.PlaneGeometry(120,120),new T3.MeshStandardMaterial({map:ptex('wood_diff.jpg',48,1),normalMap:ptex('wood_nor.jpg',48),color:'#ffffff',roughness:.82,envMapIntensity:.18}));table.rotation.x=-Math.PI/2;table.receiveShadow=true;scene.add(table);
   // shared materials and geometry
-  const TH=.08,TOP=TH;
+  const TH=.11,TOP=TH;
   const sideMat=new T3.MeshStandardMaterial({map:ptex('linen_diff.jpg',1.2,1),normalMap:ptex('linen_nor.jpg',1.2),color:'#ffffff',roughness:.92});
   const botMat=new T3.MeshStandardMaterial({color:'#c9b48d',roughness:.9});
   const boxG=new T3.BoxGeometry(.985,TH,.985);
+  const csTex=canvasTex(128,128,(g,w,h)=>{const r=g.createRadialGradient(w/2,h/2,w*.18,w/2,h/2,w*.5);r.addColorStop(0,'rgba(0,0,0,.55)');r.addColorStop(.62,'rgba(0,0,0,.32)');r.addColorStop(1,'rgba(0,0,0,0)');g.fillStyle=r;g.fillRect(0,0,w,h)});
+  const csG=new T3.PlaneGeometry(1.34,1.34),csMat=new T3.MeshBasicMaterial({map:csTex,transparent:true,depthWrite:false});
   const topTex=[],topMat=[];
   const loadImg=src=>new Promise(res=>{const im=new Image();im.onload=()=>res(im);im.onerror=()=>res(null);im.src=src});
   const svgImg=body=>loadImg('data:image/svg+xml;charset=utf-8,'+encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 100 100"><defs>${GRADS}</defs><style>${ART_CSS}</style>${body}</svg>`));
@@ -981,7 +1032,7 @@ function make3D(){
   function cottageObj(){const g=new T3.Group();g.add(mesh(quayG,cliffMat,0,TOP+.015,0));const y0=TOP+.03;
     g.add(mesh(houseG,plasterMat,0,y0+.035,0),mesh(roofG,M.red,0,y0+.07,0),mesh(chimG,rockMat,.03,y0+.1,-.02),mesh(doorG,M.trunk,0,y0+.02,.041),mesh(winG,M.glass,.051,y0+.04,0),mesh(winG,M.glass,-.051,y0+.04,0));
     g.rotation.y=Math.PI/4;return g}
-  const proto=TILES.map((T,i)=>{const g=new T3.Group();const b=new T3.Mesh(boxG,[sideMat,sideMat,topMat[i],botMat,sideMat,sideMat]);b.position.y=TH/2;b.castShadow=b.receiveShadow=true;g.add(b);
+  const proto=TILES.map((T,i)=>{const g=new T3.Group();const b=new T3.Mesh(boxG,[sideMat,sideMat,topMat[i],botMat,sideMat,sideMat]);b.position.y=TH/2;b.castShadow=b.receiveShadow=true;g.add(b);{const cs=new T3.Mesh(csG,csMat);cs.rotation.x=-Math.PI/2;cs.position.y=.0015;cs.renderOrder=-1;g.add(cs)}
     let k=0;const plants=g.userData.plants=[];let sd=i*7919+17;const rnd=()=>(sd=sd*16807%2147483647)/2147483647;
     const treeKind=()=>{const r=rnd();return r<.5?'TreeRound':r<.8?'TreePine':'TreePalm'};
     T.f.forEach((f,fi)=>{if(f.t==='isle'){const im=new T3.Mesh(isleGeo[i][fi],[grassMat,cliffMat]);im.castShadow=im.receiveShadow=true;g.add(im);
@@ -1045,7 +1096,7 @@ function make3D(){
   const ringGeo=new T3.RingGeometry(.42,.5,40);
   function splash(x,z){const m=new T3.MeshBasicMaterial({color:'#ffffff',transparent:true,opacity:.7,depthWrite:false});const r=new T3.Mesh(ringGeo,m);r.rotation.x=-Math.PI/2;r.position.set(x,.012,z);
     addFx(r,700,k=>{const e=ease(k);r.scale.setScalar(1+e*.55);m.opacity=.7*(1-k)})}
-  function floatText(txt,col,x,z,delay){const c=document.createElement('canvas');c.width=256;c.height=128;const g=c.getContext('2d');g.font='700 84px Fredoka, Nunito, sans-serif';g.textAlign='center';g.textBaseline='middle';
+  function floatText(txt,col,x,z,delay){const c=document.createElement('canvas');c.width=256;c.height=128;const g=c.getContext('2d');g.font='800 88px "Alegreya Sans", sans-serif';g.textAlign='center';g.textBaseline='middle';
     g.lineWidth=14;g.strokeStyle='rgba(31,20,16,.85)';g.strokeText(txt,128,66);g.fillStyle=col;g.fillText(txt,128,66);const t=new T3.CanvasTexture(c);t.encoding=T3.sRGBEncoding;
     const m=new T3.SpriteMaterial({map:t,transparent:true,depthWrite:false,depthTest:false,opacity:0});const sp=new T3.Sprite(m);sp.scale.set(.56,.28,1);sp.position.set(x,TOP+.5,z);sp.renderOrder=10;
     addFx(sp,1900+delay,k0=>{const k=Math.max(0,(k0*(1900+delay)-delay)/1900);sp.position.y=TOP+.5+ease(k)*.45;m.opacity=k<.15?k/.15:k>.7?(1-k)/.3:1;if(k0>=1){t.dispose();m.dispose()}})}
@@ -1100,7 +1151,7 @@ function make3D(){
       const m=new T3.Mesh(G.flat,gm);m.rotation.x=-Math.PI/2;m.rotation.z=-ghost.r*Math.PI/2;m.position.set(ghost.x,.01,ghost.y);dynG.add(m,frame(ghost.x,ghost.y,'#ffffff',.012))}
   }
   function bounds(){let x0=0,y0=0,x1=0,y1=0;if(state&&state.board)for(const k in state.board){const[x,y]=k.split(',').map(Number);x0=Math.min(x0,x);y0=Math.min(y0,y);x1=Math.max(x1,x);y1=Math.max(y1,y)}return{x0,y0,x1,y1}}
-  function fit(polar){const{x0,y0,x1,y1}=bounds();const cx=(x0+x1)/2,cz=(y0+y1)/2,asp=cv.clientWidth/Math.max(1,cv.clientHeight),nar=asp<.8,span=nar?Math.max((y1-y0+1.4)*.62,(x1-x0+1.25)/Math.max(.3,asp)*.92):Math.max(y1-y0+2.6,(x1-x0+2.6)/Math.max(.3,asp));
+  function fit(polar){const{x0,y0,x1,y1}=bounds();const cx=(x0+x1)/2,cz=(y0+y1)/2,asp=cv.clientWidth/Math.max(1,cv.clientHeight),nar=asp<.8,span=nar?Math.max((y1-y0+1.4)*.62,(x1-x0+1.25)/Math.max(.3,asp)*.92):Math.max(y1-y0+1.7,(x1-x0+2.3)/Math.max(.3,asp));
     const dir=cam3.position.clone().sub(ctl.target);let sph=new T3.Spherical().setFromVector3(dir);if(polar!=null)sph.phi=polar;else if(nar)sph.phi=Math.min(sph.phi,.62);sph.phi=Math.min(Math.max(sph.phi,.05),ctl.maxPolarAngle);
     sph.radius=Math.min(ctl.maxDistance,Math.max(3,span/(2*Math.tan(cam3.fov*Math.PI/360))*1.05));
     const nt=new T3.Vector3(cx,0,cz),np=nt.clone().add(new T3.Vector3().setFromSpherical(sph));
@@ -1165,7 +1216,7 @@ function make3D(){
 function setView(three){
   if(three&&!V3)three=false;if(V3)V3.on=three;
   $('gl').hidden=!three;$('board').style.display=three?'none':'';$('hint').hidden=!three;$('vTop').hidden=!three;$('vTilt').hidden=!three;
-  $('vMode').textContent=three?'2D':'3D';$('vMode').hidden=!V3;
+  $('vMode').innerHTML=three?'<svg class="ic" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><text x="12" y="16" text-anchor="middle" font-size="9" font-weight="800" font-family="Alegreya Sans,sans-serif" fill="currentColor">2D</text></svg>':'<svg class="ic" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M4 7.5l8 4.5 8-4.5M12 12v9" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>';$('vMode').setAttribute('aria-label',three?'Switch to 2D':'Switch to 3D');$('vMode').title=three?'Switch to 2D':'Switch to 3D';$('vMode').hidden=!V3;
   try{localStorage.setItem('li-view',three?'3d':'2d')}catch(e){}
   requestAnimationFrame(()=>{if(V3&&three)V3.resize();applyCam();if(state)fit();render()});
 }
